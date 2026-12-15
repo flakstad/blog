@@ -1,6 +1,6 @@
 baseURL = "https://andreasflakstad.no/"
-languageCode = "en-us"
-defaultContentLanguage = "en"
+languageCode = "nb-no"
+defaultContentLanguage = "nb"
 title = "Andreas Flakstad"
 enableRobotsTXT = true
 
@@ -17,7 +17,7 @@ enableRobotsTXT = true
 [params]
   # General
   author = "Andreas Flakstad"
-  description = "Andreas Flakstad is a senior product engineer who builds difficult software products, consults with software companies, and writes about technology."
+  description = "Andreas Flakstad er senior programvareutvikler og teknisk leder. Han hjelper team med produktutvikling, arkitektur, AI og integrasjoner."
   defaultTheme = "auto"
   customCSS = ["css/custom.css"]
 
